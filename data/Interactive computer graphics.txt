@@ -1,0 +1,137 @@
+OpenGL
+
+Sistemas e modelos gráficos
+	Aplicações
+	Sistema gráfico
+	Imagens: física e sintética
+	Sistemas de imagem
+	Modelo da câmera sintética {0
+	A interface do programador
+	Arquitetura de gráficos
+	Pipelines programáveis
+	Performance
+Programação gráfica
+	Aplicações 2D
+	OpenGL API
+	Primitivas e atributos {2
+	Cores {9
+	Visualização
+	Funções de controle
+	Exemplo (Sierpinski triangle)
+	Polígonos e recursão
+	Três dimensões
+	Programa interativo {17
+	Menus
+Objetos geométricos e transformações {3,4
+	Escalares, pontos e vetores
+	Primitivas 3D
+	Sistemas de coordenadas e frames
+	Frames em OpenGL
+	Classes de matrizes e vetores
+	Exemplo (Cubo)
+	Transformações afins
+	Translação, rotação e dimensionamento
+	Transformações em coordenadas homogêneas
+	Concatenação de transformações
+	Matrizes de transformação em OpenGL
+	Rotação do cubo
+	Interfaces para aplicações 3D
+	Quaternião
+Visualização {5
+	Visualização clássica e computadorizada
+	Visualizando com um computador
+	Posicionamento da câmera
+	Projeção paralela
+	Projeção em perspectiva
+	Projeções em perspectiva com OpenGL
+	Matrizes de projeção de perspectiva
+	Remoção de superfícies ocultas {7
+	Exibindo malhas
+	Projeção e sombras
+Luz e sombra
+	Luz e matéria {13
+	Fontes de luz
+	O modelo de reflexão de Phong
+	Computação de vetores
+	Sombreamento poligonal {14
+	Aproximação de uma esfera por subdivisão recursiva
+	Especificando parâmetros de iluminação
+	Implementando um modelo de luz
+	Sombreamento do modelo de esfera
+	Iluminação por fragmento
+	Iluminação global
+De vértices a fragmentos
+	Estratégias de implementação
+	4 tarefas base
+	Recorte {19
+	Recorte de segmento de linha
+	Recorte de polígono
+	Recorte de outras primitivas
+	Recorte em 3D
+	Rasterização {1
+	Algoritmo de Bresenham
+	Rasterização de polígono
+	Remoção de superfície oculta
+	Anti-serrilhado
+	Considerações da exibição
+Técnicas discretas
+	Buffers
+	Imagens digitais
+	Escrevendo no buffer
+	Métodos de mapeamento
+	Mapeamento de texturas {15
+	Mapeamento de texturas em OpenGL
+	Geração de textura
+	Mapas de ambiente
+	Mapa de reflexão
+	Mapa de relevo
+	Técnicas de composição {18
+	Amostragem e ailiasing
+Modelagem e hierarquia {6
+	Símbolos e instâncias
+	Modelos hierárquicos
+	Braço robótico
+	Árvores e percorrimento
+	Uso de ED árvore
+	Animação {11
+	Objetos gráficos
+	Grafos de cenas
+	Grafos de cenas abertos
+	Gráficos e a internet
+	Outras estruturas de árvore
+Métodos procedurais
+	Modelos algorítmicos
+	Modelos baseados em física e sistemas de partículas
+	Partículas newtonianas
+	Resolvendo sistemas de partículas
+	Restrições
+	Sistema de partículas simples
+	Modelos baseados em linguagem
+	Modelos recursivos e fractais
+	Ruído procedural
+Curvas e superfícies {8
+	Representação de curvas e superfícies
+	Critério de design
+	Curvas polinomiais cúbicas paramétricas
+	Interpolação
+	Curvas e superfícies de Hermite
+	Curvas e superfícies de Bézier
+	B-Splines cúbicas
+	B-splines gerais
+	Renderizando curvas e superfícies
+	Bule de Utah
+	Superfícies algébricas
+	Geração de malha por dados
+Renderização avançada
+	Indo além da renderização do pipeline
+	Ray tracing {20
+	Construindo um simples ray tracer
+	A equação de renderização
+	Radiosidade
+	RenderMan
+	Renderização em paralelo
+	Renderização de volume
+	Isosuperfícies e cubos em movimento
+	Simplificação de malha
+	Renderização de volume direta
+	Renderização baseado em imagem

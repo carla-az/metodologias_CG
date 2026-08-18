@@ -1,0 +1,144 @@
+DirectX 12
+
+Álgebra vetorial
+Álgebra  matricial
+Transformações {3,4
+	Transformações lineares
+	Transformações afins
+	Composição de transformações
+	Transformações de mudança de coordenada
+	Matriz de transformação versus matriz de mudança de coordenada
+	Funções de transformação matemáticas do DirectX
+Inicialização do Direct3D
+Pipeline de renderização
+	Ilusão 3D
+	Modelo de representação {2
+	Cores computadorizadas básicas
+	Geral do pipeline de renderização {10
+	Estágio de montagem de entrada
+	Estágio de shader de vértices
+	Estágios de tesselação
+	Estágio de shader de geometria
+	Recorte {19
+	Estágio de rasterização {1
+	Estágio de shader de pixel
+	Estágio de junção da saída
+Desenhando em Direct3D
+	Vértices e layout de input
+	Buffers de vértices
+	Buffers de índices
+	Exemplo de shader de vértice
+	Exemplo de shader de pixel
+	Buffers constantes
+	Compilando shaders
+	Estágio de rasterização
+	Pipeline do estado do objeto
+	Estrutura auxiliar de geometria
+Desenhando em Direct3D II
+	Recursos de quadro
+	Itens de renderização
+	Constantes de passagem
+	Geometria das formas
+	Root signatures
+Iluminação {13
+	Iteração entre luz e material
+	Vetores normais
+	Vetores importantes na iluminação
+	Lei do cosseno de Lambert
+	Iluminação difusa
+	Iluminação ambiente
+	Iluminação especular
+	Revisão modelos de iluminação
+	Implementando materiais
+	Luzes paralelas
+	Pontos de luz
+	Holofotes
+	Implementação de luz
+Textura {15
+	Revisão textura e recursos
+	Coordenadas de textura
+	Fontes de dados de texturas
+	Criando e habilitando uma textura
+	Filtros
+	Modos de endereçamento
+	Objetos amostradores
+	Amostrando texturas em um shader
+	Transformando texturas
+Blending {18
+	Equação de blending
+	Operações de blend
+	Fatores de blend
+	Estado de blend
+	Canais alpha
+	Recortando pixels
+	Névoa
+Estêncil
+	Profundidade/formato do estêncil e limpeza
+	Teste do estêncil
+	Descrevendo o estado da profundidade/estêncil
+	Implementando espelhos planares
+	Implementando sombras planares
+Shader de geometria {16
+	Programando shader de geometria
+	Arranjo de textura
+	Alpha para cobertura
+Shader de computação
+	Threads e grupos de threads
+	Um simples shader de computação
+	Recursos de entrada e saída de dados
+	Sistemas de valores para identificação de thread
+	Buffer de anexo e consumo
+	Sincronização e memória compartilhada
+Estágios de tesselação
+	Tipos das primitivas de tesselação
+	Shader de casca
+	Estágio de tesselação
+	Shader do domínio
+	Tesselando um quad
+	Cúbica de Bézier de retalhos de quad {8
+Construindo uma câmera em primeira pessoa e indexação dinâmica {0
+	Revisão da transformada de visualização
+	A classe de câmera
+	Implementações do método selecionado
+	Indexação dinâmica
+Instanciando e descarte de tronco {7
+	Instanciando hardware
+	Volumes limitantes e troncos
+Seleção
+	Transformada da tela para janela de projeção
+	Raio de seleção de espaço global/local
+	Interação raio/malha
+Mapeamento cúbico
+	Mapeamento cúbico
+	Mapeamento de ambiente
+	Aplicando textura ao céu
+	Modelando reflexão
+	Mapas cúbicos dinâmicos
+	Mapas cúbicos dinâmicos com shader de geometria
+Mapeamento normal
+	Motivação
+	Mapas normais
+	Espaço de textura/tangente
+	Espaço de tangente de vértice
+	Transformada entre espaço de tangente e de espaço
+	Código do shader de mapeamento normal
+Mapeamento de sombra {14
+	Renderizando profundidade de cena
+	Projeções ortogonais
+	Coordenadas de texturas projetivas
+	Mapeamento de sombra
+	Kernel de PCF largos
+Oclusão de ambiente
+	Oclusão de ambiente por emissão de raio
+	Oclusão do ambiente de espaço de tela
+Quatérnios
+	Revisão dos números complexos
+	Álgebra quaterniana
+	Quatérnios unitários e rotações
+	Interpolação quaterniana
+	Funções de matemática quaterniana do DirectX
+Animação de personagem {11
+	Hierarquia de quadros
+	Malha descascada
+	Blending de vértices
+	Carregando animação de um arquivo

@@ -1,0 +1,116 @@
+SRGP/SPHIGS
+
+Introdução
+	Usos de computação gráfica
+	História breve da computação gráfica
+	Vantagens de gráficos interativos
+	Framework conceitual para gráficos interativos
+Programando em Simple Raster Graphics Package(SRGP)
+	Desenhando com SRGP
+	Tratamento básico de interações
+	Funcionalidades de gráficos rasterizados
+	Limitações do SRGP
+Algoritmos básicos de gráficos rasterizados para exibir primitivas 2D
+	Panorama geral {1
+	Escaneamento de linhas de conversão
+	Escaneamento de círculos de conversão
+	Retângulos preenchedores
+	Polígonos preenchedores
+	Padrões preenchedores
+	Primitivas grossas
+	Recorte no mundo rasterizado {19
+	Linhas de recorte
+	Círculos de recorte
+	Polígonos de recorte
+	Caracteres geradores
+	SRGP_copyPixel
+	Antisserilhado
+	Tópicos avançados
+Hardware gráfico
+	Tecnologias de hardcopy
+	Tecnologias de display
+	Sistemas de display por escaneamento rasterizado
+	O controlador de vídeo
+	Dispositivos de entrada para interação do operador
+	Scanners de imagem
+Transformações geométricas
+	Preliminares matemáticos
+	Transformações 2D {3
+	Coordenadas homogêneas e representação matricial de transformações 2D
+	Composição de transformações 2D
+	Transformação de janela para viewport
+	Eficiência
+	Representação matricial de transformações 3D {4
+	Composição de transformações 3D
+	Transformações como uma mudança de coordenadas
+Visualização em 3D {5
+	A câmera sintética e os passos para visualização 3D {0
+	Projeções
+	Especificações de um visualizador 3D arbitrário
+	A matemática da projeção geométrica planar
+	Implementação da projeção geométrica planar
+	Sistemas de coordenadas
+Hierarquia de objeto e PHIGS simples (SPHIGS) {6
+	Modelagem geométrica
+	Características de pacotes gráficos em modo de retenção
+	Definindo e mostrando estruturas
+	Modelando transformações
+	Redes de estruturas hierárquicas
+	Matriz de composição em percorrimento de display
+	Tratamento de atributos de aparência em hierarquia
+	Atualização da tela e modos de renderização
+	Edição da rede de estrutura para efeitos dinâmicos
+	Interação
+	Assuntos avançados
+Dispositivos de entrada, técnicas de interação e tarefas de interação
+	Hardware de interação {17
+	Tarefas básicas de interação
+	Tarefas de interação compostas
+	Toolkits de técnica de interação
+Representação de curvas e superfícies {8
+	Malhas de polígonos
+	Curvas cúbicas paramétricas
+	Superfícies paramétricas bi-cúbicas
+	Superfícies quádricas
+	Técnicas de modelagem especializada
+Modelagem de sólidos
+	Representando sólidos
+	Operações em conjuntos booleanos regularizados
+	Instanciamento de primitivas {2
+	Representações por varredura
+	Representações por fronteiras
+	Representações por particionamento espacial
+	Geometria sólida construtiva
+	Comparação de representações
+	Interfaces de usuário para modelagem de sólidos
+Luz acromática e colorida
+	Luz acromática
+	Luz cromática
+	Modelos de cores para gráficos rasterizados {9
+	Uso de cor em computação gráfica
+A busca por realismo visual {12
+	Por que realismo?
+	Dificuldades fundamentais
+	Técnicas de renderização para desenho de linhas
+	Técnicas de renderização para imagens sombreadas
+	Modelos de objetos aprimorados
+	Dinâmicas e animações
+	Estereopsia
+	Displays aprimorados
+	Interagindo com nossos outros sentidos
+Determinação de superfícies visíveis
+	Técnicas para algoritmos eficientes de superfícies visíveis {7
+	O algoritmo z-buffer
+	Algoritmos scan-line
+	Ray tracing por superfícies visíveis
+	Outras abordagens
+Iluminação e sombreamento
+	Modelos de iluminação {13
+	Modelos de sombreamento para polígonos {14
+	Detalhes de superfícies {15
+	Sombras
+	Transparência {18
+	Algoritmos de iluminação global
+	Ray tracing recursivo {20
+	Métodos de radiosidade
+	O pipeline de renderização 10

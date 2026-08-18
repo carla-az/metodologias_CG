@@ -1,0 +1,21 @@
+Câmera sintética
+Rasterização
+Primitivas
+Transformações 2D
+Transformações 3D
+Visualização
+Modelagem hierárquica
+Eliminação de superfícies ocultas
+Curvas e superfícies
+Cores
+Pipeline
+Animação
+Realismo
+Luz
+Sombra
+Texturas
+Programação de shader
+Programas interativos
+Blending
+Crop
+Raytracing

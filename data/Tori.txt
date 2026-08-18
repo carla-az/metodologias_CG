@@ -1,0 +1,12 @@
+Pseudocódigo
+
+Intro
+Equipamentos
+Estruturas gráficas {2
+Pacotes Gráficos e Padronização
+Programação Gráfica interativa {17
+Geração de primitivos gráficos nos dispositivos de saída {10,1
+Transformações geométricas {3,4
+Visualização e recorte {5,19
+Processamento de sólidos {8,7,13,14,15,20,18
+Animação de Imagens por computador {11

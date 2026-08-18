@@ -1,0 +1,40 @@
+WPF
+
+Introdução
+Introdução 2D usando WPF
+Renderizador antigo feito moderno
+Plataforma de testes para gráficos 2D
+Introdução na percepção visual humana
+Introdução para funções 3D mistas e modelagem hierárquica
+Matemática essencial e geometria do espaço 2D e 3D
+jeito simples de descrever formas em 2D e 3D {2
+Funções em malhas
+Transformações 2D {3
+Transformações 3D {4
+Biblioteca gráfica para transformações 2D e 3D
+Especificações de câmera e transformações {0
+Aproximações padrões e representações
+Lançamento de raios e rasterização {1
+Pesquisa em plataformas gráficas 3D em tempo real
+Manipulação e representação de imagem
+Imagens e processamento de sinal
+Aumentando e diminuindo imagens
+Texturas e mapeamento de texturas {15
+Técnicas de iterações
+Splines e subdivisão de curvas {8
+Splines e subdivisão de superfícies
+Representação implícita de formas
+Malhas
+Luz {13
+Materiais e dispersão
+Cor {9
+Transporte de luz
+Probabilidade e integração de Monte Carlo
+Soluções computacionais para equação de renderização: abordagens teóricas
+Renderização na prática
+Shaders {16
+Renderização expressiva
+Movimento
+Determinação de visibilidade
+Estruturas de dados espaciais
+Hardware moderno de gráficos

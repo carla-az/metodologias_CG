@@ -1,0 +1,44 @@
+OpenGL
+
+Conceitos fundamentais
+	Dispositivos gráficos
+	Arquitetura gráfica raster
+	Aplicações gráficas 3D
+	Descrição de cenas
+	Síntese de imagem
+	Pipeline de visualização {10
+	Dispositivos, cor e luz
+Transformações geométricas {3
+	Pontos e sistemas de coordenadas
+	Transformações planas elementares
+	Coordenadas homogêneas
+	TRANSFORMAÇÕES EM 3D {4
+	Composição DE TRANSFORMAÇÕES
+	MODELAÇÃO hierárquica {6
+Modelação
+	MODELAÇÃO GEOMÉTRICA {2
+	Curvas e superfícies {8
+
+Processamento geométrico
+	OPERAÇOES DE PROCESSAMENTO GEOMÉTRIC
+	MODELO OE CAMARA VIRTUAL SIMPLES {0
+	Transformações e ESPAÇOS COORDENADOS
+	TRANSFORMAÇÃO OE Visualização {5
+	TRANSFORMAÇÃO DE PROJEÇÃO
+	Transformação de viewport
+Recorte {19
+	Recorte de segmentos de reta
+	Recorte de polígonos
+Iluminação e Sombreamento
+	Fontes de luz {13
+	Modelo de iluminação local de Blinn-phong
+	Sombreamento {14
+Discretização
+	Operações de discretização
+	Rasterização {1
+	Cálculo de cor nos fragmentos
+	Composição {18
+	Aliasing e Antialiasing
+Fotorrealismo {12
+	Ray tracing {20
+	Radiosidade

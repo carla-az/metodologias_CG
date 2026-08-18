@@ -1,0 +1,41 @@
+Visão geral
+	Histórico
+	Áreas
+	Características da percepção visual
+	Representação de dados
+	Modelagem e estruturas de dados
+Transformações
+	Sistemas de coordenadas
+	Sistemas de coordenadas e a Computação Gráfica
+	Escalares, pontos e vetores
+	Aritmética de vetores
+	Produto interno e produto vetorial
+	Matrizes
+	Transformações lineares
+	Transformações afins
+	Quatérnios – representação alternativa para rotações
+	Câmera virtual
+	Projeções
+	Câmera virtual (parâmetros intrínsecos)
+Curvas e superfícies {8
+	Representação de curvas
+	Superfícies
+Cores {9
+	Fundamentos básicos
+	Formas de descrição de cores
+Renderização
+	Etapas da renderização {10
+	Rasterização {1
+	Tratamento de visibilidade {7
+	Iluminação {13,14
+	Texturas {15
+Animação {11
+	Histórico
+	Aplicações da animação
+	Animação por computador
+	Formas de animação
+	Captura de movimento
+	Animação de personagens 3D
+	Animação de superfícies deformáveis
+	Produções de animação
+	Princípios de animação

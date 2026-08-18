@@ -1,0 +1,17 @@
+GKS
+
+Intro
+Dispositivos físicos de exibição gráfica e de entrada
+Tração de curvas em dispositivos matriciais {1
+Transformações em 2D {3
+Preenchimento de regiões
+Pacos gráficos: o GKS
+Primitivas gráficas de saída {2,9
+Sistemas de coordenadas {5,19
+Segmentação
+Dispositivos lógicos de entrada
+Estações de trabalho {17
+Aspectos complementares do GKS
+Representação 3D {4,0
+Eliminação de superfícies ocultas {7
+Ajustes de curvas e superfícies {8

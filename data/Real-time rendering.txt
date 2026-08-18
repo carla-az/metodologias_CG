@@ -1,0 +1,92 @@
+Pipeline {10
+GPU {16
+	Pipeline GPU
+	Shader programável
+	Evolução do shader programável
+	Shader de vértices
+	Shader de geometria
+	Shader de pixel
+	Estágio de fusão
+	Efeitos
+Transformações {3,4
+	Transformações básicas
+	Matriz especial de transformação e operações
+	Quaternião
+	Mescla de vértices
+	Morph
+	Projeções
+Aparência visual
+	Fenômeno visual
+	Fontes de luz
+	Material
+	Sensor
+	Sombreamento
+	Aliasing e anti-serrilhamento
+	Transparência, alpha e composição
+	Correção de gama
+Textura {15
+	Pipeline de textura
+	Textura de imagem
+	Textura procedural
+	Textura animada
+	Mapeamento de material
+	Mapeamento de alpha
+	Mapeamento de relevo
+Sombreamento avançado
+	Radiometria
+	Fotometria
+	Colorimetria
+	Tipos de fontes de luz
+	Teoria BRFD
+	Modelo BRDF
+	Aquisição e representação BRDF
+	Implementando BRDF
+	Combinando Luz e materiais
+Iluminação de área e ambiente {13
+	Radiometria para iluminação arbitrária
+	Fontes de luz de área
+	Luz ambiente
+	Mapeamento de ambiente
+	Reflexão brilhante com mapas de ambiente
+	Mapeamento de Irradiação do ambiente
+Iluminação global
+	Sombras {14
+	Oclusão de ambiente
+	Reflexões
+	Transmissividade
+	Refração
+	Caustica
+	Dispersão global de subsuperfície
+	Iluminação global total
+	Iluminação precomputada
+	Oclusão precomputada
+	Transferência de radiância precomputada
+Efeitos baseado em imagem
+	Espectro de renderização
+	Efeitos de visualização fixa
+	Skybox
+	Renderização de campos de luz
+	Sprites e camadas
+	Billboarding
+	Sistemas de partículas
+	Técnicas de deslicamento
+	Processamento de imagens
+	Correção de cor
+	Mapeamento de tom
+	Reflexo e difusão da lente
+	Neblina
+	Renderização de volume
+Renderização não-fotorealística
+	Renderização cartunesca
+	Renderização de silhueta
+	Outros estilos
+	Linhas
+Técnicas poligonais {2
+Curvas e Superfícies curvadas {8
+Algoritmos de aceleração {7
+Otimização do pipeline
+Métodos de teste de interseção
+Detecção de colisão
+Hardware gráfico
+O futuro
+	 

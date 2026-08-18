@@ -1,0 +1,21 @@
+Hardware de computação gráfica
+Software de computação gráfica
+Primitivas de gráficos de saída {2
+Atributos de primitivas de gráficos
+Implementação de algoritmos para primitivas e atributos de gráficos
+Transformações geométricas 2D {3
+Visualização 2D {5
+Transformações geométricas 3D {4
+Modelagem hierárquica {6
+Animação computadorizada {11
+Representações de objetos 3D
+Representações spline {8
+Métodos de detecção de superfícies visíveis {7
+Modelos de iluminação e métodos de renderização de superfície {13
+Métodos de textura e detalhamento de superfícies {15
+Modelos de cores aplicações coloridas {9
+Métodos iterativos de entrada e GUI {17
+Iluminação global
+Shaders programáveis {16
+Modelagem algorítmica
+Visualização de conjunto de dados
